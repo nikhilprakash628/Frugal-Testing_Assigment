@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Registration Form</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Registration Form</h2>
+
+    <div id="formError" class="form-error"></div>
+
+    <form id="registrationForm">
+
+        <label>First Name *</label>
+        <input type="text" id="firstName" required>
+
+        <label>Last Name *</label>
+        <input type="text" id="lastName" required>
+
+        <label>Email *</label>
+        <input type="email" id="email" required>
+
+        <label>Phone Number *</label>
+        <input type="text" id="phone" required>
+
+        <label>Age</label>
+        <input type="number" id="age">
+
+        <label>Gender *</label>
+        <div class="gender">
+            <input type="radio" name="gender" value="Male"> Male
+            <input type="radio" name="gender" value="Female"> Female
+            <input type="radio" name="gender" value="Other"> Other
+        </div>
+
+        <label>Address</label>
+        <textarea id="address"></textarea>
+
+        <label>Country *</label>
+        <select id="country">
+            <option value="">Select Country</option>
+            <option value="India">India</option>
+            <option value="USA">USA</option>
+        </select>
+
+        <label>State *</label>
+        <select id="state">
+            <option value="">Select State</option>
+        </select>
+
+        <label>City *</label>
+        <select id="city">
+            <option value="">Select City</option>
+        </select>
+
+        <label>Password *</label>
+        <input type="password" id="password">
+
+        <div id="strengthMsg"></div>
+
+        <label>Confirm Password *</label>
+        <input type="password" id="confirmPassword">
+
+        <div class="terms">
+            <input type="checkbox" id="terms"> I agree to Terms & Conditions *
+        </div>
+
+        <button type="submit" id="submitBtn" disabled>Submit</button>
+
+        <div id="successMsg" class="success-msg"></div>
+
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
